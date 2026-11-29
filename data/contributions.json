@@ -1,22 +1,22 @@
 {
   "username": "perkypearl",
-  "generated_at": "2026-11-28T15:29:56Z",
+  "generated_at": "2026-11-29T15:31:34Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 151,
-  "active_days": 131,
+  "total_contributions": 152,
+  "active_days": 132,
   "avg_per_active_day": 1.2,
   "current_streak": {
-    "length": 119,
+    "length": 120,
     "start": "2026-08-01",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "longest_streak": {
-    "length": 119,
+    "length": 120,
     "start": "2026-08-01",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-08-02",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 27
+      "total": 28
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
